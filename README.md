@@ -23,4 +23,4 @@ The figure shows the pick&place mission in Groot.
 ![Alt text](img/BT_mission_all.jpg)
 
 ### Who do I talk to? ###
-Razan Ghzouli(razan.ghzouli@chalmers.se)
+Removed for double blind review.
