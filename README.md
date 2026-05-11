@@ -1,11 +1,13 @@
  # README #
 
 
-# The Benefits and Challenges of Adopting Behavior Trees in Practice
+# Behavior Trees for Robotic Systems: An Empirical Study on Practices and Experiences
 
 ### What is this repository for? ###
 
-This online Appendix is for the paper: The Benefits and Challenges of Adopting Behavior Trees in Practice.
+This online Appendix is for the paper:  Behavior Trees for Robotic Systems: An Empirical Study on Practices and Experiences.
+
+We are progressively updating the repo with the full data...
 
 ## Folder Structure: ##
 
