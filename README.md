@@ -15,7 +15,6 @@ We are progressively updating the repo with the full data...
 ```bash
 main
 │
-└───img (figures for the pick&place mission extracted from Groot)
 ├───survey-data (contains the full survey and participants' answers)
 │ ├──survey.pdf (The file contains the full survey shared with the participants)
 │ ├──survey-data.xlsx (The file contains the survey questions and the answers of the participants)
