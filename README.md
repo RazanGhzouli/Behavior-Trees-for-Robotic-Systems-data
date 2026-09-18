@@ -20,9 +20,6 @@ main
 │ ├──survey.pdf (The file contains the full survey shared with the participants)
 │ ├──survey-data.xlsx (The file contains the survey questions and the answers of the participants)
 ```
-## The Pick&Place mission:
-The figure shows the pick&place mission in Groot.
-![Alt text](img/BT_mission_all.jpg)
 
 ### Who do I talk to? ###
-Removed for double blind review.
+Razan Ghzouli
